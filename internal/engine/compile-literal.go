@@ -1,6 +1,6 @@
 package engine
 
-import "github.com/kode4food/argex/internal/isa"
+import "github.com/argyll-systems/argex/internal/isa"
 
 // array builds an array of elements. A leading run of plain elements uses one Array op. Each later
 // element folds in with Push, each spread with Concat

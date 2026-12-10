@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/argex"
-	app "github.com/kode4food/argex/cmd/aq/internal"
+	"github.com/argyll-systems/argex"
+	app "github.com/argyll-systems/argex/cmd/aq/internal"
 )
 
 type (

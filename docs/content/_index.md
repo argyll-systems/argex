@@ -46,7 +46,7 @@ Argyll Expressions is designed to work directly with the values Go’s `encoding
 Evaluate an expression directly, or compile it once and reuse it across inputs. Compiled expressions support concurrent evaluation.
 
 ```sh
-go get github.com/kode4food/argex@latest
+go get github.com/argyll-systems/argex@latest
 ```
 
 [Bind a Go function]({{< relref "/docs/functions#environments-in-go" >}}) to make it available inside an expression.

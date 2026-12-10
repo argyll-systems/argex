@@ -10,7 +10,7 @@ aliases:
 ## Install
 
 ```sh
-go get github.com/kode4food/argex@latest
+go get github.com/argyll-systems/argex@latest
 ```
 
 ## Parse, Compile, and Run

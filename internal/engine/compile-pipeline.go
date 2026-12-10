@@ -3,7 +3,7 @@ package engine
 import (
 	"slices"
 
-	"github.com/kode4food/argex/internal/isa"
+	"github.com/argyll-systems/argex/internal/isa"
 )
 
 // collection compiles a pipeline: the outermost stage plus every map/filter stage chained through

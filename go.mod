@@ -1,4 +1,4 @@
-module github.com/kode4food/argex
+module github.com/argyll-systems/argex
 
 go 1.27.0
 

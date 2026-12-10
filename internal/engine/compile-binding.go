@@ -1,6 +1,6 @@
 package engine
 
-import "github.com/kode4food/argex/internal/isa"
+import "github.com/argyll-systems/argex/internal/isa"
 
 type bindPatternArgs struct {
 	pattern   *node

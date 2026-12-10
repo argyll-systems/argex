@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kode4food/argex"
+	"github.com/argyll-systems/argex"
 )
 
 type (

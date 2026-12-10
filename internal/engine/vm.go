@@ -5,7 +5,7 @@ import (
 	"math"
 	"slices"
 
-	"github.com/kode4food/argex/internal/isa"
+	"github.com/argyll-systems/argex/internal/isa"
 )
 
 type (

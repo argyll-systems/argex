@@ -1,7 +1,7 @@
 // Package argex evaluates Argyll Expressions over JSON values
 package argex
 
-import "github.com/kode4food/argex/internal/engine"
+import "github.com/argyll-systems/argex/internal/engine"
 
 type (
 	// Program is a compiled expression, safe for concurrent evaluation

@@ -8,7 +8,7 @@ weight: 15
 `aq` runs Argyll Expressions against JSON from files or standard input and prints the results.
 
 ```sh
-go install github.com/kode4food/argex/cmd/aq@latest
+go install github.com/argyll-systems/argex/cmd/aq@latest
 ```
 
 ```sh

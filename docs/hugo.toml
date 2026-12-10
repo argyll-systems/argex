@@ -1,4 +1,4 @@
-baseURL = "https://kode4food.github.io/argex/"
+baseURL = "https://argyll-systems.github.io/argex/"
 locale = "en-us"
 title = "Argyll Expressions"
 
@@ -29,5 +29,5 @@ title = "Argyll Expressions"
   BookSearch = true
   BookToC = true
   BookLogo = "img/argex-logo.svg"
-  BookRepo = "https://github.com/kode4food/argex"
+  BookRepo = "https://github.com/argyll-systems/argex"
   BookEditPath = "edit/main/docs/content"

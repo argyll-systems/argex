@@ -3,7 +3,7 @@ package engine
 import (
 	"fmt"
 
-	"github.com/kode4food/argex/internal/isa"
+	"github.com/argyll-systems/argex/internal/isa"
 )
 
 var binaryOpcodes = map[string]isa.Opcode{

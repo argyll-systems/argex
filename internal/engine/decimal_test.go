@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/argex"
+	"github.com/argyll-systems/argex"
 )
 
 type (

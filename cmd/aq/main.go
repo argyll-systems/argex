@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	app "github.com/kode4food/argex/cmd/aq/internal"
+	app "github.com/argyll-systems/argex/cmd/aq/internal"
 )
 
 func main() {

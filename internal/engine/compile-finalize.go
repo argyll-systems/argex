@@ -1,6 +1,6 @@
 package engine
 
-import "github.com/kode4food/argex/internal/isa"
+import "github.com/argyll-systems/argex/internal/isa"
 
 // labelSite is where a label landed and the stack depth its jumps carry there
 type labelSite struct {

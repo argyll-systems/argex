@@ -8,7 +8,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/kode4food/argex"
+	"github.com/argyll-systems/argex"
 )
 
 // runner evaluates one compiled program against each input value and writes the results
