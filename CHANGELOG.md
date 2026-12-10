@@ -2,6 +2,10 @@
 
 Notable changes to Argyll Expressions.
 
+## 0.2
+
+- The module path is `github.com/argyll-systems/argex`
+
 ## 0.1.12-0.1.13
 
 - Inspect the input shape an expression needs with `Program.Input`
