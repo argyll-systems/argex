@@ -88,6 +88,9 @@ func containerEqual(left, right any) bool {
 				matched = false
 				continue
 			}
+			if len(left) == 0 || &left[0] == &right[0] {
+				continue
+			}
 			for i, item := range left {
 				pending = append(pending, operands{
 					left:  item,
